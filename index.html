@@ -8,10 +8,29 @@
 </head>
 <body>
 
-    <h1>আমার দোকান</h1>
-    <p>আমাদের অনলাইন শপে আপনাকে স্বাগতম!</p>
+    <header>
+        <h1>🛍️ আমার দোকান</h1>
+        <p>আপনার পছন্দের অনলাইন শপ</p>
+    </header>
 
-    <h2>আমাদের প্রোডাক্ট</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#cart">Cart 🛒</a>
+    </nav>
 
+    <div class="container">
+        <h2>আমাদের প্রোডাক্ট</h2>
+
+        <div class="products" id="products"></div>
+
+        <div id="cart">
+            <h2>Shopping Cart 🛒</h2>
+            <p>মোট পণ্য: <span id="cart-count">0</span></p>
+            <p>সর্বমোট: ৳<span id="total">0</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
