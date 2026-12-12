@@ -1,59 +1,36 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমার দোকান</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f5f5f5;
-    color: #222;
-}
+    <header>
+        <h1>🛍️ আমার দোকান</h1>
+        <p>আপনার পছন্দের অনলাইন শপ</p>
+    </header>
 
-header {
-    background: #087f5b;
-    color: white;
-    padding: 20px;
-    text-align: center;
-}
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#cart">Cart 🛒</a>
+    </nav>
 
-nav {
-    background: #066b4d;
-    padding: 12px;
-    text-align: center;
-}
+    <div class="container">
+        <h2>আমাদের প্রোডাক্ট</h2>
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-}
+        <div class="products" id="products"></div>
 
-.container {
-    padding: 25px;
-    text-align: center;
-}
+        <div id="cart">
+            <h2>Shopping Cart 🛒</h2>
+            <p>মোট পণ্য: <span id="cart-count">0</span></p>
+            <p>সর্বমোট: ৳<span id="total">0</span></p>
+        </div>
+    </div>
 
-.products {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 20px;
-    margin-top: 25px;
-}
-
-.product {
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px #ddd;
-}
-
-.product button {
-    background: #087f5b;
-    color: white;
-    border: none;
-    padding: 10px 18px;
-    margin-top: 12px;
-    border-radius: 5px;
-    cursor: pointer;
-}
+    <script src="script.js"></script>
+</body>
+</html>
